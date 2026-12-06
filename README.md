@@ -14,3 +14,12 @@
 - Testimonials are omitted pending authentic text and permission. Founder and project details require owner review.
 - Project form prepares a WhatsApp/email brief; no backend email submission or storage. No API keys, analytics or tracking added.
 - Live deployment, visual rendering, remote images, accessibility and device testing remain unverified. This archive does not change the live repository or DNS.
+
+## V2 editorial redesign
+- Embedded CSS and JS on every HTML page; no CDN animation library.
+- Entrance animations, scroll reveals, service ticker, hover motion, progress indicator and reviewer carousel. Reduced-motion setting respected; ticker can be paused by activating it.
+- All seven project pages contain contextual storytelling based on project descriptions and sector; client-specific briefs, design decisions and results are not asserted without evidence.
+- Client voices lists the four supplied reviewer names; actual testimonial statements are unavailable. Before publication, replace the four “Written testimonial not yet published.” lines in index.html and about.html with approved quotes, and obtain permission.
+- Supplied Imgur URLs remain remote and unverified. If any images fail, download the originals yourself and replace URLs with local files.
+- Existing project enquiry sends via user-opened mail or WhatsApp, not server-side.
+- GitHub Pages: extract this archive and upload its contents (not the enclosing folder) to the configured publishing directory. Preserve CNAME and .nojekyll.
