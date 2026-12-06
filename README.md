@@ -1,3 +1,7 @@
+## GitHub Pages deployment — V1.1
+
+Every HTML page now embeds its CSS and JavaScript. No external stylesheet or script is required. Extract the ZIP and replace all old HTML files in the published branch/folder. Include `.nojekyll` if possible. In repository Settings → Pages, confirm the correct branch and folder (usually main / root). Commit the files, check the deployment status under Actions, then reload the published URL in a private browser tab. Do not upload the ZIP itself. Preserve any existing custom domain CNAME file. Remote project photos still need verification.
+
 # Spibody Digitalz Hub — website rebuild
 
 A standalone, multi-page HTML/CSS/JavaScript implementation of the approved black, ivory and electric-lime creative direction. No build dependencies or account required for local preview. This choice differs from the earlier proposed Next.js stack: the current features can be delivered on static hosting without a runtime, and the site can later be migrated to Next.js for server-side features.
